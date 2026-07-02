@@ -1,0 +1,6 @@
+[submodule "cs_academy_default_project"]
+	path = cs_academy_default_project
+	url = https://github.com/otmanon/cs_academy_project
+[submodule "cs_academy_skinning"]
+	path = cs_academy_skinning
+	url = https://github.com/otmanon/cs_academy_skinning
