@@ -4,3 +4,6 @@
 [submodule "cs_academy_skinning"]
 	path = cs_academy_skinning
 	url = https://github.com/otmanon/cs_academy_skinning
+[submodule "cs_academy_heat_diffusion"]
+	path = cs_academy_heat_diffusion
+	url = https://github.com/otmanon/cs_academy_heat_diffusion/
