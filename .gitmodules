@@ -7,3 +7,6 @@
 [submodule "cs_academy_heat_diffusion"]
 	path = cs_academy_heat_diffusion
 	url = https://github.com/otmanon/cs_academy_heat_diffusion/
+[submodule "cs_academy_vfx"]
+	path = cs_academy_vfx
+	url = https://github.com/prash-red/cs_academy_vfx.git
