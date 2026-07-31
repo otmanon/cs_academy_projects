@@ -14,6 +14,7 @@ project template), so once you know one, you know them all.
 | **Default Template** | [`cs_academy_default_project/`](cs_academy_default_project) | The starter template every project is built from. |
 | **Introduction to Skinning** | [`cs_academy_skinning/`](cs_academy_skinning) | A linear blend skinning tool for posing 3D characters. |
 | **Heat Diffusion** | [`cs_academy_heat_diffusion/`](cs_academy_heat_diffusion) | A heat diffusion simulator that spreads heat across a grid. |
+| **VFX Workshop** | [`cs_academy_vfx/`](cs_academy_vfx) | Structure-from-motion and compositing a 3D model into real filmed footage. |
 
 ## Getting started
 
