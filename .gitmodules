@@ -7,3 +7,6 @@
 [submodule "cs_academy_heat_diffusion"]
 	path = cs_academy_heat_diffusion
 	url = https://github.com/otmanon/cs_academy_heat_diffusion/
+[submodule "cs-academy-verified-compiler"]
+	path = cs-academy-verified-compiler
+	url = https://github.com/ebresafegaga/cs-academy-verified-compiler
